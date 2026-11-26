@@ -2,9 +2,11 @@
 
 [![treg.to](https://img.shields.io/badge/treg.to-catalog-111111?style=for-the-badge)](https://treg.to) [![stars](https://img.shields.io/github/stars/cobusgreyling/treg-jobs?style=social)](https://github.com/cobusgreyling/treg-jobs/stargazers) [![license](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
+![Stop renting a seat for one agent run](assets/header.png)
+
 > **Stop renting a seat for one agent run. Call the job. Keep the receipt.**
 
-Six calls on 26 November 2026 cost **$0.007685**. Each one has a call id. The keyword `treg.to` came back empty and was still billed.
+Six calls on 26 November 2026 cost **$0.007685**. Each one has a call id. The keyword `treg.to` came back empty and was still billed. That miss is call `e0be44977b424674b0489bf85de8d8e0`.
 
 ```bash
 curl -fsSL https://treg.to/install.sh | sh
@@ -12,10 +14,13 @@ treg login
 treg call treg.google.serp.organic \
   --method POST \
   --header 'X-Treg-Route-Max-Cost: 0.02' \
+  --header "Idempotency-Key: serp-$(date -u +%F)" \
   --data '{"q":"treg.to","country":"us","limit":5}'
 ```
 
 The server and the catalog are [superdesigndev/treg](https://github.com/superdesigndev/treg). This repo is the receipt.
+
+<!-- calls-start -->
 
 ## The six calls
 
@@ -28,7 +33,19 @@ The server and the catalog are [superdesigndev/treg](https://github.com/superdes
 | 5 | [competitor-ads](jobs/competitor-ads/SKILL.md) | OpenRouter, Inc. About 300 US ads. Domain openrouter.ai. | 0.001880 |
 | 6 | [work-email](jobs/work-email/SKILL.md) | Hit. Mailbox domain matched. Provider said verified. The address is not in the repo. | 0.000950 |
 
-Call ids, timestamps, and the 7685 micro-USD total are in [COSTS.md](COSTS.md). A per-call ceiling does not add up across a loop. That total is the loop.
+<!-- calls-end -->
+
+Call ids and timestamps are in [COSTS.md](COSTS.md). A per-call ceiling does not add up across a loop. That total is the loop.
+
+## What the money bought
+
+A miss is still a charge. Volume for `treg.to` returned no row and cost $0.001790.
+
+A ceiling skips a provider before the request. Both volume calls capped the route at $0.02. DataForSEO lists $0.09 for that job, so the route skipped it and SE Ranking answered.
+
+A hit can be one referring domain. The backlink page is five nofollow URLs on gptdemo.net.
+
+A provider's verified flag is that provider's flag. The work-email call did not send `X-Treg-Route-Verify`. The address is not in the repo. The route default ceiling is $1.00. This call set $0.02 and stopped the waterfall, so it cost $0.000950.
 
 ## Jobs
 
@@ -43,10 +60,10 @@ Call ids, timestamps, and the 7685 micro-USD total are in [COSTS.md](COSTS.md). 
 `treg --json call` prints `charged_micro` and `call_id` next to the provider body. Copy those into `receipt.json`. A new idempotency key is a new call. The same key returns the stored answer and charges nothing.
 
 ```bash
-python3 scripts/check_receipts.py
+python3 scripts/check_receipts.py --self-test
 ```
 
-The check reads the files. It does not call treg.
+The check reads the files. It does not call treg. It fails when `COSTS.md`, the table above, or [resources/sources.md](resources/sources.md) disagree with a receipt.
 
 ## Quoted references
 

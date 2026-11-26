@@ -19,4 +19,4 @@ Read `_treg.served_by` and `charged_micro`. Copy `url_from`, `url_to`, `nofollow
 
 The first page can be several URLs on one referring domain. That is the page you paid for. To continue, send `output.next_cursor` back as `cursor` with the same body. A new page is a new charge.
 
-The 2026-11-26 page for `treg.to` is in `receipt.json`.
+The 2026-11-26 page for `treg.to` is five nofollow URLs on gptdemo.net. That page is the receipt.

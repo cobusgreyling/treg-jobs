@@ -5,7 +5,7 @@ description: Find a work email from a name and a company domain through treg, un
 
 # Work email
 
-Call the routed finder with the inputs you hold. A name plus a domain skips providers that require a LinkedIn URL. Cap the call. `X-Treg-Route-Waterfall: 0` stops at the first provider so a miss does not walk the rest of the price list.
+Call the routed finder with the inputs you hold. A name plus a domain skips providers that require a LinkedIn URL. The catalog default for `X-Treg-Route-Max-Cost` is $1.00, and a miss walks the next provider up to that dollar. Cap the call. `X-Treg-Route-Waterfall: 0` stops at the first provider.
 
 ```bash
 treg call treg.people.email.find \
