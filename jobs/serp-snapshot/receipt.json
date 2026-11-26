@@ -1,0 +1,54 @@
+{
+  "job": "serp-snapshot",
+  "tool_id": "treg.google.serp.organic",
+  "max_cost_usd": 0.02,
+  "calls": [
+    {
+      "ran_at": "2026-11-26T11:58:31Z",
+      "call_id": "77eb69b8f8e04969a0e64dd15168b5fd",
+      "http_status": 200,
+      "charged_micro": 380,
+      "outcome": "hit",
+      "served_by": "crawl4ai.google.serp.organic",
+      "idempotency_key": "treg-jobs-serp-2026-11-26",
+      "request": {
+        "q": "treg.to",
+        "country": "us",
+        "language": "en",
+        "limit": 5
+      },
+      "public_sample": [
+        {
+          "position": 1,
+          "title": "treg.to: OpenRouter for agent tools and data, pay per call",
+          "url": "https://treg.to/",
+          "domain": "treg.to"
+        },
+        {
+          "position": 2,
+          "title": "GitHub - superdesigndev/treg: OpenRouter for agent tools. ...",
+          "url": "https://github.com/superdesigndev/treg",
+          "domain": "github.com"
+        },
+        {
+          "position": 3,
+          "title": "Treg: OpenRouter for tools with 2600 APIs, 0% markup",
+          "url": "https://www.producthunt.com/products/treg-openrouter-for-tools",
+          "domain": "producthunt.com"
+        },
+        {
+          "position": 4,
+          "title": "Treg.to",
+          "url": "https://www.linkedin.com/company/treg-to",
+          "domain": "linkedin.com"
+        },
+        {
+          "position": 5,
+          "title": "Treg.to Review: Is This Pay-As-You-Go API Platform Worth ...",
+          "url": "https://www.salesforge.ai/blog/treg-to-review",
+          "domain": "salesforge.ai"
+        }
+      ]
+    }
+  ]
+}

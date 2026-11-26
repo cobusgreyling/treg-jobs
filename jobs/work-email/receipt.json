@@ -1,0 +1,36 @@
+{
+  "job": "work-email",
+  "tool_id": "treg.people.email.find",
+  "max_cost_usd": 0.02,
+  "calls": [
+    {
+      "ran_at": "2026-11-26T11:58:40Z",
+      "call_id": "1f02855521264234a6030e3220634a24",
+      "http_status": 200,
+      "charged_micro": 950,
+      "outcome": "hit",
+      "served_by": "crawl4ai.people.email.find",
+      "domain_match": true,
+      "provider_verified": true,
+      "route_verify": false,
+      "address_omitted": true,
+      "providers_dropped_for_linkedin_url": 13,
+      "idempotency_key": "treg-jobs-email-2026-11-26",
+      "request": {
+        "domain": "stripe.com",
+        "full_name": "Patrick Collison"
+      },
+      "route": [
+        {
+          "endpoint_id": "crawl4ai.people.email.find",
+          "outcome": "hit",
+          "charged_micro": 950
+        }
+      ],
+      "headers": {
+        "X-Treg-Route-Max-Cost": "0.02",
+        "X-Treg-Route-Waterfall": "0"
+      }
+    }
+  ]
+}

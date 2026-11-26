@@ -1,0 +1,33 @@
+{
+  "job": "competitor-ads",
+  "tool_id": "scrapecreators.x.v1-google-adlibrary-advertisers-search",
+  "calls": [
+    {
+      "ran_at": "2026-11-26T11:58:38Z",
+      "call_id": "38a26c61dfc34fa094fcfce1ede12ab6",
+      "http_status": 200,
+      "charged_micro": 1880,
+      "outcome": "hit",
+      "served_by": "scrapecreators.x.v1-google-adlibrary-advertisers-search",
+      "idempotency_key": "treg-jobs-ads-2026-11-26",
+      "request": {
+        "query": "openrouter"
+      },
+      "public_sample": {
+        "advertisers": [
+          {
+            "name": "OpenRouter, Inc.",
+            "advertiser_id": "AR00087982585447186433",
+            "region": "US",
+            "number_of_ads_estimate": 300
+          }
+        ],
+        "websites": [
+          {
+            "domain": "openrouter.ai"
+          }
+        ]
+      }
+    }
+  ]
+}

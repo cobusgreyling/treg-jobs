@@ -1,0 +1,84 @@
+{
+  "job": "weekly-seo",
+  "tool_id": "treg.google.keywords.volume",
+  "max_cost_usd": 0.02,
+  "calls": [
+    {
+      "ran_at": "2026-11-26T11:58:27Z",
+      "call_id": "e0be44977b424674b0489bf85de8d8e0",
+      "http_status": 200,
+      "charged_micro": 1790,
+      "outcome": "miss",
+      "served_by": null,
+      "idempotency_key": "treg-jobs-weekly-seo-2026-11-26",
+      "request": {
+        "keywords": [
+          "treg.to"
+        ],
+        "country": "us",
+        "language": "en"
+      },
+      "route": [
+        {
+          "endpoint_id": "dataforseo.google.keywords.volume",
+          "outcome": "skipped",
+          "charged_micro": 0,
+          "detail": "would exceed max cost"
+        },
+        {
+          "endpoint_id": "seranking.google.keywords.volume",
+          "outcome": "miss",
+          "charged_micro": 1790,
+          "ignored_filters": [
+            "language"
+          ]
+        }
+      ],
+      "public_sample": []
+    },
+    {
+      "ran_at": "2026-11-26T11:59:34Z",
+      "call_id": "e3e12d740f6848db9cc2a590b903e36f",
+      "http_status": 200,
+      "charged_micro": 1790,
+      "outcome": "hit",
+      "served_by": "seranking.google.keywords.volume",
+      "idempotency_key": "treg-jobs-weekly-seo-openrouter-2026-11-26",
+      "request": {
+        "keywords": [
+          "openrouter"
+        ],
+        "country": "us",
+        "language": "en"
+      },
+      "route": [
+        {
+          "endpoint_id": "dataforseo.google.keywords.volume",
+          "outcome": "skipped",
+          "charged_micro": 0,
+          "detail": "would exceed max cost"
+        },
+        {
+          "endpoint_id": "seranking.google.keywords.volume",
+          "outcome": "hit",
+          "charged_micro": 1790,
+          "ignored_filters": [
+            "language"
+          ]
+        }
+      ],
+      "public_sample": [
+        {
+          "keyword": "openrouter",
+          "volume": 96200,
+          "cpc": 0.15,
+          "difficulty": 95,
+          "competition": 0.16,
+          "intents": [
+            "I"
+          ]
+        }
+      ]
+    }
+  ]
+}

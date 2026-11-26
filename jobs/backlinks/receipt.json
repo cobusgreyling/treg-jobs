@@ -1,0 +1,67 @@
+{
+  "job": "backlinks",
+  "tool_id": "treg.web.backlinks.list",
+  "max_cost_usd": 0.02,
+  "calls": [
+    {
+      "ran_at": "2026-11-26T11:58:35Z",
+      "call_id": "bcf9dbaef1fa49c4a5475d236044cfbc",
+      "http_status": 200,
+      "charged_micro": 895,
+      "outcome": "hit",
+      "served_by": "seranking.web.backlinks.list",
+      "idempotency_key": "treg-jobs-backlinks-2026-11-26",
+      "request": {
+        "target": "treg.to",
+        "limit": 5
+      },
+      "public_sample": [
+        {
+          "url_from": "https://www.gptdemo.net/ko/tool/waveform-ai/",
+          "url_to": "https://treg.to/",
+          "nofollow": true,
+          "inlink_rank": 0,
+          "domain_inlink_rank": 39,
+          "first_seen": "2026-11-25",
+          "last_visited": "2026-11-25"
+        },
+        {
+          "url_from": "https://www.gptdemo.net/tw/tool/digital-self-by-fiction/",
+          "url_to": "https://treg.to/",
+          "nofollow": true,
+          "inlink_rank": 0,
+          "domain_inlink_rank": 39,
+          "first_seen": "2026-11-25",
+          "last_visited": "2026-11-25"
+        },
+        {
+          "url_from": "https://www.gptdemo.net/ja/tool/greenbids-ai/",
+          "url_to": "https://treg.to/",
+          "nofollow": true,
+          "inlink_rank": 0,
+          "domain_inlink_rank": 39,
+          "first_seen": "2026-11-25",
+          "last_visited": "2026-11-25"
+        },
+        {
+          "url_from": "https://www.gptdemo.net/hi/tool/fusionos-ai/",
+          "url_to": "https://treg.to/",
+          "nofollow": true,
+          "inlink_rank": 0,
+          "domain_inlink_rank": 39,
+          "first_seen": "2026-11-25",
+          "last_visited": "2026-11-25"
+        },
+        {
+          "url_from": "https://www.gptdemo.net/tw/tool/fusionos-ai/",
+          "url_to": "https://treg.to/",
+          "nofollow": true,
+          "inlink_rank": 0,
+          "domain_inlink_rank": 39,
+          "first_seen": "2026-11-25",
+          "last_visited": "2026-11-25"
+        }
+      ]
+    }
+  ]
+}
